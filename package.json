@@ -4,7 +4,7 @@
   "description": "> *\"The task of the modern educator is not to cut down jungles, but to irrigate deserts.\"* - C.S. Lewis",
   "main": "index.js",
   "scripts": {
-    "dev": "lite-server -c bs-config.json",
+    "dev": "serve .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -20,7 +20,6 @@
   },
   "homepage": "https://github.com/faithseal/HYT2#readme",
   "devDependencies": {
-    "lite-server": "^2.6.1",
     "serve": "^14.2.5"
   }
 }
