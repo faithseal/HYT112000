@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Holy Tech AI: Empowering people of faith with ethical AI technology for spiritual growth and community building.">
+    <title>Holy Tech AI - Faith Meets Innovation</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Enhanced Global Styles */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #020617;
+            color: #e2e8f0;
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            line-height: 1.625;
+            letter-spacing: 0.025em;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Strategic Navigation Enhancement */
+        .strategic-nav {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-container:hover {
+            transform: scale(1.05);
+        }
+
+        .logo-text {
+            color: #f472b6;
+            font-family: 'Orbitron', monospace;
+            font-size: 1.75rem;
+            font-weight: 700;
+            text-shadow: 0 0 10px rgba(244, 114, 182, 0.5);
+            margin-left: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #7dd3fc;
+            background: rgba(6, 182, 212, 0.1);
+            text-shadow: 0 0 8px rgba(6, 182, 212, 0.6);
+        }
+
+        /* Hero Section Enhancement */
+        .hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(244, 114, 182, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #f8fafc;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            text-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #94a3b8;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 0.75rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.125rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(8, 145, 178, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #0e7490 0%, #155e75 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(8, 145, 178, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #f472b6;
+            padding: 1rem 2rem;
+            border: 2px solid #f472b6;
+            border-radius: 0.75rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.125rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(244, 114, 182, 0.1);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(244, 114, 182, 0.3);
+        }
+
+        /* Mission Section */
+        .mission-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #7dd3fc;
+            margin-bottom: 3rem;
+            text-shadow: 0 0 15px rgba(125, 211, 252, 0.5);
+        }
+
+        .mission-content {
+            text-align: center;
+            font-size: 1.25rem;
+            color: #cbd5e1;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Features Grid */
+        .features-section {
+            padding: 6rem 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #06b6d4, #f472b6);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(244, 114, 182, 0.5);
+        }
+
+        .feature-icon {
+            width: 3rem;
+            height: 3rem;
+            background: linear-gradient(135deg, #06b6d4, #f472b6);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            color: #7dd3fc;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .feature-description {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        /* Wormwood Hook Enhancement */
+        .wormwood-section {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+
+        .wormwood-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            border: 2px solid #f472b6;
+            border-radius: 1rem;
+            padding: 2.5rem;
+            box-shadow: 0 0 30px rgba(244, 114, 182, 0.2);
+        }
+
+        .wormwood-intro {
+            font-style: italic;
+            color: #f472b6;
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 8px rgba(244, 114, 182, 0.3);
+        }
+
+        .wormwood-content {
+            font-size: 1.125rem;
+            line-height: 1.7;
+            color: #cbd5e1;
+        }
+
+        .wormwood-content em {
+            color: #f472b6;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Footer Enhancement */
+        .footer {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(6, 182, 212, 0.3);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: #7dd3fc;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #7dd3fc;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(6, 182, 212, 0.2);
+            color: #64748b;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.25rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-container {
+                padding: 0 1rem;
+                flex-direction: column;
+                height: auto;
+                padding-top: 1rem;
+                padding-bottom: 1rem;
+            }
+            
+            .nav-links {
+                margin-top: 1rem;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Strategic Navigation -->
+    <nav class="strategic-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-text">HolyTechAI</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="screwtape.html" class="nav-link">Screwtape</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Enhanced Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Where Sacred Wisdom Meets Advanced Intelligence</h1>
+            <p class="hero-subtitle">Empowering faith communities with ethical AI technology that enhances spiritual growth and strengthens human connection</p>
+            <div class="cta-buttons">
+                <a href="screwtape.html" class="btn-primary">Explore Digital Discipleship</a>
+                <a href="blog.html" class="btn-secondary">Read Our Insights</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wormwood Hook Section -->
+    <section class="wormwood-section">
+        <div class="wormwood-container">
+            <p class="wormwood-intro">From the desk of Wormwood:</p>
+            <div class="wormwood-content">
+                "My dear uncle Screwtape, I write with grave concern. The humans have begun to harness their artificial intelligence for <em>spiritual growth</em>. They're creating technology that strengthens faith rather than distracts from it. If they succeed in merging ancient wisdom with modern innovation, our carefully crafted digital distractions will be rendered useless. We must act quickly before this 'Holy Tech' movement gains momentum..."
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="section-container">
+            <h2 class="section-title">Our Sacred Mission</h2>
+            <p class="mission-content">
+                To bridge the sacred and the synthetic—helping believers navigate, harness, and discern the age of artificial intelligence with spiritual clarity, ethical grounding, and unwavering commitment to authentic human flourishing.
+            </p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="section-container">
+            <h2 class="section-title">Strategic Initiatives</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Digital Discipleship Framework</h3>
+                    <p class="feature-description">Comprehensive guidelines for integrating AI tools into spiritual practice while maintaining authentic faith and avoiding digital idolatry.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3 class="feature-title">Theological AI Assessment</h3>
+                    <p class="feature-description">Rigorous evaluation of AI tools through biblical principles, helping churches and individuals make informed technology decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3 class="feature-title">Faith Community Network</h3>
+                    <p class="feature-description">Connecting believers, churches, and organizations to share resources, experiences, and best practices for ethical AI implementation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3 class="feature-title">Ethical AI Standards</h3>
+                    <p class="feature-description">Developing and promoting AI ethics frameworks rooted in Christian values, ensuring technology serves humanity's highest calling.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3 class="feature-title">Sacred Innovation Lab</h3>
+                    <p class="feature-description">Pioneering AI applications that enhance spiritual growth, from prayer assistance to biblical study tools, always prioritizing human agency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3 class="feature-title">Digital Wisdom Education</h3>
+                    <p class="feature-description">Training programs and resources helping faith leaders and communities navigate AI thoughtfully and purposefully.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>HolyTechAI</h3>
+                <p>Bridging ancient wisdom and modern technology to create a more spiritually connected digital world.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="blog.html">Blog & Insights</a></li>
+                    <li><a href="screwtape.html">Digital Temptations</a></li>
+                    <li><a href="about.html">Our Mission</a></li>
+                    <li><a href="contact.html">Connect</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#">AI Ethics Framework</a></li>
+                    <li><a href="#">Digital Discipleship Guide</a></li>
+                    <li><a href="#">Community Guidelines</a></li>
+                    <li><a href="#">Educational Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:hello@holytechai.com">hello@holytechai.com</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Community Forum</a></li>
+                    <li><a href="#">Partners</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 HolyTechAI. All rights reserved. Built with purpose and integrity.</p>
+        </div>
+    </footer>
+</body>
+</html>
