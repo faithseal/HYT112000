@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+    <meta http-equiv="Referrer-Policy" content="no-referrer">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
     <meta name="description" content="HolyTechAI Blog: Explore insights, tutorials, and discussions on faith, ethics, and artificial intelligence.">
     <title>Blog - Faith + AI Insights - HolyTechAI</title>
     <link rel="stylesheet" href="style.css">
@@ -318,7 +322,7 @@
                 <aside class="blog-sidebar">
                     <div class="sidebar-widget sidebar-search">
                         <h4>Search Insights</h4>
-                        <form action="#" method="get">
+                        <form action="/search" method="get">
                             <input type="search" placeholder="Search..." name="s">
                             <button type="submit" class="btn">Go</button>
                         </form>
@@ -349,7 +353,7 @@
                     <div class="sidebar-widget">
                         <h4>Stay Informed</h4>
                         <p>Get the latest Faith + AI insights delivered to your inbox.</p>
-                        <form action="#" method="post">
+                        <form action="/api/subscribe" method="post">
                             <input type="email" placeholder="Your email" required style="width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid var(--border-color); background-color: var(--secondary-color); color: var(--text-color); border-radius: 4px;">
                             <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
                         </form>
