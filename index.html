@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+    <meta http-equiv="Referrer-Policy" content="no-referrer">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
     <meta name="description" content="Holy Tech AI: Empowering people of faith with ethical AI technology for spiritual growth and community building.">
     <title>Holy Tech AI - Faith Meets Innovation</title>
     <link rel="stylesheet" href="style.css">
@@ -491,7 +495,7 @@
             <div class="waitlist-section-container">
                 <h2>Join Our Waitlist</h2>
                 <p>Be among the first to experience Holy Tech AI when we launch. We'll keep you updated on our progress.</p>
-                <form class="waitlist-form">
+                <form class="waitlist-form" action="/api/waitlist" method="POST">
                     <input type="email" placeholder="Your email address" required>
                     <button type="submit" class="btn btn-primary" style="width: 100%">Sign Up</button>
                 </form>
