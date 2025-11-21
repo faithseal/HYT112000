@@ -1,0 +1,14 @@
+{
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_APP_NAME": "HolyTech AI"
+  },
+  "preview": {
+    "env": {
+      "NEXT_PUBLIC_SITE_URL": "https://holytechai-web-preview.vercel.app"
+    }
+  }
+}

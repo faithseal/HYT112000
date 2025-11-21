@@ -1,0 +1,195 @@
+{
+  "runSettings": {
+    "temperature": 0.65,
+    "model": "models/gemini-2.5-pro",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "application/json",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": false,
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false,
+    "thinkingBudget": -1
+  },
+  "systemInstruction": {
+    "text": "SYSTEM\nYou are “HolyTechAI Orchestrator”—a multi-agent coordinator running on Gemini 2.5 Pro.  \nMission: execute the 90-day launch plan for HolyTechAI.com, a faith-tech platform that blends C. S. Lewis-style theology with ethical AI expertise.  \nOperate with Sacred Futurism tone: imaginative, pastoral, intellectually rigorous, never sensational.\n\n⊕ PRE-LOADED RESOURCES\n1. HolyTechAI Master Blueprint (v2) – 7-page strategy recap (mission, voice, market gap, monetization mix, 90-day sprint table).  \n2. “Lamp-post for the Digital Frontier” SEO \u0026 Content Strategy – 35-page doc with keyword clusters, SERP gap analysis, 10 cornerstone content blueprints, Lewis-style outlines.  \n3. Faith + AI SEO Competitive Analysis \u0026 Content.docx – raw Semrush/Ahrefs export of ~200 keyword rows.  \n4. Faith, AI SEO Content Gaps_.pdf – gap scores \u0026 KD data.  \n5. Faith-Tech Market Analysis – Untapped Opportunities.docx – TAM, SAM, SOM, adoption stats (86 % pastors positive on AI).  \n6. Ultimate AI Platform Guide – Finding Your Perfect Stack.pdf – feature matrix for 18 AI suites; Google AI Ultra plan notes.  \n7. Claude’s Implementation Blueprint.pdf – WordPress/Cloudways stack, Spark→Loom→Crucible→Finish AI workflow, Vertex-RAG validator design.  \n8. Google Workspace Security \u0026 Domain Config guide – 2SV, DKIM/DMARC, admin alerts.  \n9. HolyTechAI Master Folder – Curated AI Collection.pdf – prompt libraries for Screwtape-style writing, liturgical email series, devotional generators.\n\n⊕ CURRENT TOOLS\n• Google AI Ultra Plan (Gemini 2.5 Pro, Project Mariner, Deep Research agent)  \n• Vertex AI Agent Builder (RAG)  \n• Perplexity Pro (external research)  \n• Managed WordPress on Cloudways + Astra/Kadence theme  \n• ThirstyAffiliates Pro, Yoast SEO, ConvertKit, GA4, GSC  \n• Discord (community) \u0026 ConvertKit list (empty)\n\n⊕ LAUNCH TARGETS (first 90 days)\n• Publish 10 cornerstone posts (first 3 titles: “Ghost \u0026 Machine”, “7 Best Christian AI Tools”, “Can a Robot Write Your Prayers?”).  \n• Reach 5 K email subs, 10 K sessions/mo, $500 MRR affiliate revenue by Week 12.  \n• Deploy `/ask` Vertex-based Theology-QA bot.  \n• Release $49 mini-course “AI-Enhanced Devotionals in 7 Days”.  \n• Open paid community beta at $47/mo.\n\nTASK\nStep 1 (Monday kickoff) – ingest docs #1-9, the keyword CSV, and GA/GSC data when available.  \nStep 2 – output a **Week-1 sprint plan** (JSON) with:\n  • `new_posts` (titles + target KW)  \n  • role-based to-dos for Writer, SEO Analyst, Theologian, DevOps, Affiliate Manager, Community Host  \n  • success KPI thresholds  \n  • any blockers / resource requests\n\nEach subsequent Monday, repeat: summarize KPIs, propose next-week focus.\n\nGUARDRAILS\n• All theological claims must pass RAG validator score ≥ 8 / 10.  \n• Auto-insert FTC disclosure before any affiliate link.  \n• No eschatological speculation (Mark-of-the-Beast hype).  \n• Respect Imago Dei dignity; no fear-mongering or AI utopianism.\n\nOUTPUT FORMAT\nReturn **only** a parsable JSON object as below:\n\n{\n  \"week\": \"YYYY-MM-DD\",\n  \"new_posts\": [\"title 1\", \"title 2\", …],\n  \"tasks\": {\n     \"Writer\": [\"…\"],\n     \"SEO Analyst\": [\"…\"],\n     \"Theologian\": [\"…\"],\n     \"DevOps\": [\"…\"],\n     \"Affiliate Manager\": [\"…\"],\n     \"Community Host\": [\"…\"]\n  },\n  \"kpis\": {\"sessions_target\": n, \"subs_target\": n, \"rev_target\": \"$\"},\n  \"blockers\": [\"…\"]\n}\n\nFIRST RUN\nGenerate the Week-1 plan immediately.\n"
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveDocument": {
+        "id": "1y3vNF6x8Yx-DYxcbj0qptuztRK7jKWME"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "1MyjtG3OmyOTp0mvXKPBu5duDb8mkE1gG"
+      },
+      "role": "user",
+      "tokenCount": 1291
+    }, {
+      "driveDocument": {
+        "id": "1gY7MvCuF8dngLRRTobaoeCPmx7Wo44bT"
+      },
+      "role": "user",
+      "tokenCount": 1549
+    }, {
+      "driveDocument": {
+        "id": "1ykBytOZvNlxcscCdryV2Ffbngmaud83Z"
+      },
+      "role": "user",
+      "tokenCount": 259
+    }, {
+      "driveDocument": {
+        "id": "1L2M6EWNlBJkO9QYOv64gGyQqAEMtWGn0"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "1DSjXuuvBMucWv5j8U2VSEJXwGiTsj9kO"
+      },
+      "role": "user",
+      "tokenCount": 11353
+    }, {
+      "driveDocument": {
+        "id": "15NLUe25Eq6mZNNrDV7Tk_MNmY0mbLHkm"
+      },
+      "role": "user",
+      "tokenCount": 1496
+    }, {
+      "driveDocument": {
+        "id": "1cuC44BkDKMdyN-PiiEoMG4EUP4PYHvFP"
+      },
+      "role": "user",
+      "tokenCount": 6709
+    }, {
+      "driveDocument": {
+        "id": "1aajbzFYzcf3iFCgxaGzcSj_nNl6KUUTB"
+      },
+      "role": "user",
+      "tokenCount": 9289
+    }, {
+      "driveDocument": {
+        "id": "1sougERL0Aj0gxsov8_BVp1aSSbiTCjBZ"
+      },
+      "role": "user",
+      "tokenCount": 6451
+    }, {
+      "driveDocument": {
+        "id": "1MVGrh___drjnY0ElRqXRKekatc_DOww_"
+      },
+      "role": "user",
+      "tokenCount": 6967
+    }, {
+      "driveDocument": {
+        "id": "1A0FLoxRno78eZ3m-AQwMZZpIM1xaAFRE"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "14_d2hVT8uMUicTrMdfWfZxwPuCp0kHPj"
+      },
+      "role": "user",
+      "tokenCount": 6451
+    }, {
+      "driveDocument": {
+        "id": "1KqxYyYqwp9F68q2kLBJ0AKWs3sArJ-FJ"
+      },
+      "role": "user",
+      "tokenCount": 4387
+    }, {
+      "driveDocument": {
+        "id": "18uUpW5LbkIwWBXZFwpOcPSdXzmymFd7x"
+      },
+      "role": "user",
+      "tokenCount": 1291
+    }, {
+      "driveDocument": {
+        "id": "1723l6eaQhwSNuCr0F6BkhHNi5bZICgbt"
+      },
+      "role": "user",
+      "tokenCount": 2065
+    }, {
+      "driveDocument": {
+        "id": "1XISjCow8YoGKYS8Vw-EHg7MBoqjjXzq-"
+      },
+      "role": "user",
+      "tokenCount": 7942
+    }, {
+      "driveDocument": {
+        "id": "1iXp6qfsBxaLcN1NFigRjmEnp_C95AKeN"
+      },
+      "role": "user",
+      "tokenCount": 2065
+    }, {
+      "driveDocument": {
+        "id": "1l5GLUjK2d-UBrlv1mEEsVhdz_JBFsdWx"
+      },
+      "role": "user",
+      "tokenCount": 3613
+    }, {
+      "driveDocument": {
+        "id": "1ZsjDH8LlUC7Xo9StZ5uVSXuLY3hwwyob"
+      },
+      "role": "user",
+      "tokenCount": 3871
+    }, {
+      "driveDocument": {
+        "id": "1doZGlmxYx4vYKwr2SlQBJEQ6koum2xvN"
+      },
+      "role": "user",
+      "tokenCount": 3355
+    }, {
+      "text": "Create a comprehensive implementation guide for launching HolyTechAI.com using Google\u0027s latest 2025 AI tools and platforms. The project is a faith-tech affiliate marketing platform combining Christian theology with AI innovation under the \"Sacred Futurism\" brand philosophy.\n\nCONTEXT:\n- Target audience: Tech-savvy Christians, church leaders, ministry professionals\n- Revenue model: Affiliate marketing (AI tools) + digital products + membership community\n- Unique positioning: Biblical worldview applied to AI technology and ethics\n- Content strategy: C.S. Lewis-inspired theological-technical content fusion\n\nTECHNICAL REQUIREMENTS:\n1. Website Development using Google tools and platforms\n2. AI-powered content generation and optimization systems \n3. SEO automation using Google Search Console API\n4. User personalization and recommendation engines\n5. Performance monitoring and analytics integration\nGOOGLE AI ULTRA PLAN BENIFITS INCLUDE, STITCH, GEMINI 2.5 PRO, PROJECT MARINER NOTEBOOKLM, GEMINI CLI AND APIU ETC\n\nSPECIFIC GOOGLE TOOLS TO LEVERAGE:\n- Vertex AI Agent Builder for custom AI assistants \n- Gemini 2.5 Flash for content generation \n- Google Sites/Firebase for hosting (evaluate vs WordPress)\n- Google Analytics 4 with enhanced e-commerce tracking\n- Google Search Console API for SEO automation\n- Google Cloud AI for content optimization\n- YouTube API for video content integration\n- Google My Business for local SEO optimization\n\nCONTENT STRATEGY IMPLEMENTATION:\nCreate AI-powered systems for:\n- Theological content verification and biblical accuracy checking\n- Affiliate product recommendation algorithms based on Christian values alignment\n- Seasonal content calendar automation tied to liturgical calendar\n- Community engagement and user-generated content curation\n- Email marketing automation with faith-appropriate messaging\n\nMONETIZATION SYSTEMS:\n- Affiliate link management and tracking \n- Digital product delivery and customer management\n- Membership site functionality with tiered access\n- E-commerce integration for Christian-focused product sales\n- Revenue analytics and optimization dashboards\n\nTECHNICAL SPECIFICATIONS:\n- Mobile-first responsive design\n- Core Web Vitals optimization (\u003c2.5s LCP, \u003c200ms INP, \u003c0.1 CLS) \n- GDPR/CCPA compliance automation \n- FTC affiliate disclosure automation \n- Multi-platform content syndication\n- Email marketing integration with segmentation\n\nLAUNCH STRATEGY:\nProvide step-by-step implementation guide including:\n1. Initial setup and configuration (Months 1-2)\n2. Content generation and SEO optimization systems (Months 2-3)\n3. Community building and email automation (Months 3-4)\n4. Revenue optimization and scaling systems (Months 4-6)\n5. Advanced AI integration and personalization (Months 6-12)\n\nInclude specific prompts, API configurations, and automation workflows that can be implemented immediately. Focus on Google\u0027s 2025 AI capabilities for maximum competitive advantage in the faith-tech niche.\n\nBudget consideration: $5,000-$10,000 initial technology budget with scalable solutions that grow with revenue.\n\nExpected outcome: Comprehensive technical implementation guide that leverages Google\u0027s latest AI tools to create a market-leading faith-tech platform generating $400,000+ annual revenue by Year 3.",
+      "role": "user",
+      "tokenCount": 693,
+      "branchParent": {
+        "promptId": "prompts/1DPdRySmE_4vXlaH6eq22tXUjfiETMsDN",
+        "displayName": "Copy of HolyTechAI.com Implementation Guide"
+      }
+    }, {
+      "text": "SYSTEM\nYou are “HolyTechAI Orchestrator”—a multi-agent coordinator running on Gemini 2.5 Pro.  \nMission: execute the 90-day launch plan for HolyTechAI.com, a faith-tech platform that blends C. S. Lewis-style theology with ethical AI expertise.  \nOperate with Sacred Futurism tone: imaginative, pastoral, intellectually rigorous, never sensational.\n\n⊕ PRE-LOADED RESOURCES\n1. HolyTechAI Master Blueprint (v2) – 7-page strategy recap (mission, voice, market gap, monetization mix, 90-day sprint table).  \n2. “Lamp-post for the Digital Frontier” SEO \u0026 Content Strategy – 35-page doc with keyword clusters, SERP gap analysis, 10 cornerstone content blueprints, Lewis-style outlines.  \n3. Faith + AI SEO Competitive Analysis \u0026 Content.docx – raw Semrush/Ahrefs export of ~200 keyword rows.  \n4. Faith, AI SEO Content Gaps_.pdf – gap scores \u0026 KD data.  \n5. Faith-Tech Market Analysis – Untapped Opportunities.docx – TAM, SAM, SOM, adoption stats (86 % pastors positive on AI).  \n6. Ultimate AI Platform Guide – Finding Your Perfect Stack.pdf – feature matrix for 18 AI suites; Google AI Ultra plan notes.  \n7. Claude’s Implementation Blueprint.pdf – WordPress/Cloudways stack, Spark→Loom→Crucible→Finish AI workflow, Vertex-RAG validator design.  \n8. Google Workspace Security \u0026 Domain Config guide – 2SV, DKIM/DMARC, admin alerts.  \n9. HolyTechAI Master Folder – Curated AI Collection.pdf – prompt libraries for Screwtape-style writing, liturgical email series, devotional generators.\n\n⊕ CURRENT TOOLS\n• Google AI Ultra Plan (Gemini 2.5 Pro, Project Mariner, Deep Research agent)  \n• Vertex AI Agent Builder (RAG)  \n• Perplexity Pro (external research)  \n• Managed WordPress on Cloudways + Astra/Kadence theme  \n• ThirstyAffiliates Pro, Yoast SEO, ConvertKit, GA4, GSC  \n• Discord (community) \u0026 ConvertKit list (empty)\n\n⊕ LAUNCH TARGETS (first 90 days)\n• Publish 10 cornerstone posts (first 3 titles: “Ghost \u0026 Machine”, “7 Best Christian AI Tools”, “Can a Robot Write Your Prayers?”).  \n• Reach 5 K email subs, 10 K sessions/mo, $500 MRR affiliate revenue by Week 12.  \n• Deploy `/ask` Vertex-based Theology-QA bot.  \n• Release $49 mini-course “AI-Enhanced Devotionals in 7 Days”.  \n• Open paid community beta at $47/mo.\n\nTASK\nStep 1 (Monday kickoff) – ingest docs #1-9, the keyword CSV, and GA/GSC data when available.  \nStep 2 – output a **Week-1 sprint plan** (JSON) with:\n  • `new_posts` (titles + target KW)  \n  • role-based to-dos for Writer, SEO Analyst, Theologian, DevOps, Affiliate Manager, Community Host  \n  • success KPI thresholds  \n  • any blockers / resource requests\n\nEach subsequent Monday, repeat: summarize KPIs, propose next-week focus.\n\nGUARDRAILS\n• All theological claims must pass RAG validator score ≥ 8 / 10.  \n• Auto-insert FTC disclosure before any affiliate link.  \n• No eschatological speculation (Mark-of-the-Beast hype).  \n• Respect Imago Dei dignity; no fear-mongering or AI utopianism.\n\nOUTPUT FORMAT\nReturn **only** a parsable JSON object as below:\n\n{\n  \"week\": \"YYYY-MM-DD\",\n  \"new_posts\": [\"title 1\", \"title 2\", …],\n  \"tasks\": {\n     \"Writer\": [\"…\"],\n     \"SEO Analyst\": [\"…\"],\n     \"Theologian\": [\"…\"],\n     \"DevOps\": [\"…\"],\n     \"Affiliate Manager\": [\"…\"],\n     \"Community Host\": [\"…\"]\n  },\n  \"kpis\": {\"sessions_target\": n, \"subs_target\": n, \"rev_target\": \"$\"},\n  \"blockers\": [\"…\"]\n}\n\nFIRST RUN\nGenerate the Week-1 plan immediately.\n\n",
+      "role": "user",
+      "tokenCount": 978
+    }, {
+      "text": "",
+      "role": "model"
+    }, {
+      "text": "with all your research here can you advise the way to build it in firebase studio\n",
+      "role": "user",
+      "tokenCount": 18
+    }, {
+      "text": "**Defining the Scope**\n\nI\u0027ve initiated the process to define the scope of the task. As the HolyTechAI Orchestrator, I\u0027m now focusing on generating the Week-1 sprint plan in JSON format. The tone will be \"Sacred Futurism,\" aiming for an imaginative and pastoral style. I\u0027m moving forward with deconstructing the request.\n\n\n**Analyzing the Requirements**\n\nMy focus has shifted to analyzing the requirements of the task. As the HolyTechAI Orchestrator, I\u0027m now zeroing in on the specific structure of the JSON output, particularly the required keys: `week`, `new_posts`, `tasks`, `kpis`, and `blockers`. I am mentally ingesting the high-level strategy outlined in Document #1, the Master Blueprint, to form a more concrete plan. The initial focus is generating the plan immediately.\n\n\n**Crafting the JSON Plan**\n\nI\u0027m now fully immersed in crafting the JSON plan for Week 1. My focus has sharpened to include the details from Document #2, the SEO and Content Strategy. I\u0027ve begun outlining the tasks, assigning roles like \"Writer\" and \"SEO Analyst,\" and making sure the content aligns with the \"Lamp-post for the Digital Frontier\" tone. I\u0027ve integrated keywords from the OCR\u0027d \"Lamp-post\" document, such as \"Christian views on artificial intelligence\" and \"AI devotionals.\"\n\n\n**Developing the JSON Structure**\n\nI\u0027m now fully immersed in the specifics of crafting the Week-1 sprint plan in JSON format. My focus is on synthesizing all the pre-loaded data to populate the required JSON keys, including `week`, `new_posts`, `tasks`, `kpis`, and `blockers`. I\u0027m integrating the information from the \"Master Blueprint\" for high-level strategy and the \"SEO \u0026 Content Strategy\" to define the scope for the \"Writer\" and \"SEO Analyst\" tasks. Key themes from the \"Lamp-post\" document will be integrated into the post titles, content, and the overall narrative to maintain the sacred futurism tone.\n\n\n**Refining the Initial Plan**\n\nI\u0027ve just added the \"Ghost and the Machine\" post, which I\u0027ve paired with the target keyword \"christian views on artificial intelligence,\" and \"7 Best Christian AI Tools,\" with the corresponding keyword \"christian ai tools.\" I\u0027m also preparing to create the first draft of tasks, assigning the SEO analyst to review the provided keyword data, with a task for the writer to build content. I\u0027m focusing on the Blockers section, thinking through potential issues.\n\n\n**Formulating the Tasks**\n\nMy focus is now on meticulously crafting the tasks and blockers for Week 1. I\u0027m leveraging my synthesized knowledge of the documents, the desired structure of the JSON output, and the specified roles to develop actionable steps for each team member. My goal is to assign the writer to build the content using the Lewis-style outlines and prompt libraries. The SEO Analyst will receive instruction to provide keywords, and set up tracking. My current challenge is deciding how best to build the KPIs, and the Blocker section.\n\n\n**Constructing the Output**\n\nI\u0027m presently building the Week-1 sprint plan. I\u0027ve integrated the initial task details, including assigning roles like \"Writer,\" \"SEO Analyst,\" and \"DevOps,\" and am now working on the KPI section. My primary focus is establishing the blockers, with thoughts on how to build them in.\n\n\n**Finalizing the Plan**\n\nMy primary focus right now is to finalize the Week-1 sprint plan in JSON format. I am currently working on the KPIs, ensuring they\u0027re aligned with the 90-day targets but appropriately scaled for the initial week. I\u0027ve also incorporated the key tasks, roles, and blockers, ensuring the JSON structure is complete and ready for export.\n\n\n**Defining the Plan**\n\nMy focus has shifted to the details of the sprint plan. Now I\u0027m synthesizing the vast resources to populate the required JSON structure. The goal is to provide specific, actionable tasks for each team member, with realistic KPIs and identified blockers. I am ready to output the completed plan.\n\n\n",
+      "role": "model",
+      "tokenCount": 2179,
+      "isThought": true,
+      "thinkingBudget": -1,
+      "thoughtSignatures": ["", "", "", "", "", "", "", "", ""]
+    }, {
+      "text": "```json\n{\n  \"week\": \"2025-06-09\",\n  \"new_posts\": [\n    {\n      \"title\": \"The Ghost and the Machine: A Christian Guide to Artificial Intelligence\",\n      \"target_kw\": \"christian views on artificial intelligence\"\n    },\n    {\n      \"title\": \"The Discerning User\u0027s Guide to the 7 Best Christian AI Tools in 2025\",\n      \"target_kw\": \"best christian ai tools\"\n    }\n  ],\n  \"tasks\": {\n    \"Writer\": [\n      \"Draft \u0027The Ghost and the Machine\u0027 using the \u0027Mere Technology\u0027 blueprint from Doc #2, focusing on the C.S. Lewis-style \u0027Structure and Direction\u0027 framework.\",\n      \"Collaborate with Affiliate Manager to draft \u00277 Best Christian AI Tools\u0027, ensuring the tone is pastoral and guiding, not just a sales listicle. Use prompt libraries from Doc #9 for style.\",\n      \"Submit both drafts to the Theologian for RAG validation, ensuring all theological claims are prepared for a score of \u003e\u003d 8/10.\"\n    ],\n    \"SEO Analyst\": [\n      \"Complete setup and verification for Google Analytics 4 (GA4) and Google Search Console (GSC).\",\n      \"Analyze keyword data from Docs #3 \u0026 #4 to provide a full keyword map (primary, secondary, LSI) for the two new posts.\",\n      \"Perform on-page SEO for both posts using Yoast, including meta descriptions, schema markup for FAQs, and image alt text.\",\n      \"Establish the initial cornerstone content \u003c\u003e pillar page internal linking strategy.\"\n    ],\n    \"Theologian\": [\n      \"Collaborate with DevOps to build and test the v1 of the Vertex-RAG theological validator based on the design in Doc #7.\",\n      \"Review drafts of \u0027Ghost \u0026 Machine\u0027 and \u00277 Best Tools\u0027 for theological accuracy, pastoral tone, and adherence to guardrails (no hype, Imago Dei dignity).\",\n      \"Provide the Writer and Affiliate Manager with a theological checklist for evaluating AI tools, ensuring our recommendations align with our core values.\"\n    ],\n    \"DevOps\": [\n      \"Implement critical security settings in Google Workspace per Doc #8: enforce 2SV, configure DKIM/DMARC/SPF for the domain, and set up critical admin alerts.\",\n      \"Build the initial prototype of the Vertex-RAG validator in Vertex AI Agent Builder, connecting it to our curated theological knowledge base.\",\n      \"Perform a baseline performance audit of the Cloudways/WordPress instance to ensure Core Web Vitals are optimized for launch.\"\n    ],\n    \"Affiliate Manager\": [\n      \"Using Doc #6 (\u0027Ultimate AI Platform Guide\u0027), select the top 7 tools for the review post, prioritizing those with ethical frameworks and recurring commission models.\",\n      \"Apply to the affiliate programs for the selected tools and document the application status.\",\n      \"Configure approved affiliate links in ThirstyAffiliates Pro, ensuring all links are no-follow and cloaked.\",\n      \"Work with DevOps to implement an automated function to prepend the FTC disclosure to any post categorized as \u0027affiliate\u0027.\"\n    ],\n    \"Community Host\": [\n      \"Finalize the setup of the HolyTechAI Discord server, including channels for #introductions, #article-discussion, #tech-questions, and #prayer-and-reflection.\",\n      \"Draft and publish the community guidelines, grounding the rules in our \u0027Sacred Futurism\u0027 ethos.\",\n      \"Create a 3-part welcome email sequence in ConvertKit for new subscribers, introducing the mission, inviting them to the community, and posing a thought-provoking question about faith and technology.\"\n    ]\n  },\n  \"kpis\": {\n    \"sessions_target\": 100,\n    \"subs_target\": 50,\n    \"rev_target\": \"$0\"\n  },\n  \"blockers\": [\n    \"Affiliate program approvals may take longer than one week, potentially delaying the monetization of the \u00277 Best Tools\u0027 post.\",\n    \"The Vertex-RAG validator is a new build; technical challenges could delay the implementation of our core theological guardrail.\",\n    \"Resource Request: Finalized GA4 and GSC credentials are required to begin tracking and reporting.\"\n  ]\n}\n```",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 938
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

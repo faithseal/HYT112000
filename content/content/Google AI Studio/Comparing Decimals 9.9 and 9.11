@@ -1,0 +1,57 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.0-flash-exp",
+    "candidateCount": 1,
+    "topP": 0.95,
+    "topK": 40,
+    "maxOutputTokens": 8192,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_NONE"
+    }, {
+      "category": "HARM_CATEGORY_CIVIC_INTEGRITY",
+      "threshold": "BLOCK_LOW_AND_ABOVE"
+    }],
+    "responseMimeType": "text/plain",
+    "enableCodeExecution": false,
+    "enableEnhancedCivicAnswers": true,
+    "enableSearchAsATool": false,
+    "enableBrowseAsATool": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "text": "What is bigger, 9.9 or 9.11?",
+      "role": "user",
+      "tokenCount": 16
+    }, {
+      "text": "9.9 is smaller than 9.11.\n\nHere\u0027s why:\n\n* **Whole Number Part:** Both numbers have the same whole number part, which is 9.\n* **Decimal Part:** We need to compare the decimal parts. \n    * 9.9 has a decimal part of .9 (nine-tenths)\n    * 9.11 has a decimal part of .11 (eleven-hundredths)\n* **Comparing:** .9 (which is the same as .90) is smaller than .11.\n\nTherefore, 9.11 is bigger than 9.9.\n",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 137
+    }, {
+      "text": "wrong\n",
+      "role": "user",
+      "tokenCount": 3
+    }, {
+      "text": "You are absolutely right! My apologies. I made a mistake in comparing the decimal portions. \n\nHere\u0027s the correct explanation:\n\n* **Whole Number Part:** Both numbers have the same whole number part, which is 9.\n* **Decimal Part:** We need to compare the decimal parts.\n    * 9.9 has a decimal part of .9 (nine-tenths, which is the same as .90 or ninety-hundredths)\n    * 9.11 has a decimal part of .11 (eleven-hundredths)\n* **Comparing:**  .90 is **larger** than .11\n\nTherefore, **9.9 is bigger than 9.11.**\n\nThanks for pointing out my error! I need to be more careful.\n",
+      "role": "model",
+      "finishReason": "STOP"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

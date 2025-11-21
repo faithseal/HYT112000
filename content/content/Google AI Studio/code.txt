@@ -1,0 +1,51 @@
+{
+  "week": "2025-06-23",
+  "new_posts": [
+    "The Ghost and the Machine: A Hopeful Christian Guide to Artificial Intelligence (Target KW: 'christian views on artificial intelligence', 'what does the bible say about ai')",
+    "The 7 Best Christian AI Tools (2025 Review) (Target KW: 'christian ai tools', 'ai for church ministry')"
+  ],
+  "tasks": {
+    "Writer": [
+      "Draft 'The Ghost and the Machine' post using Blueprint #1 from 'Lamp-post for the Digital Frontier' doc.",
+      "Draft 'The 7 Best Christian AI Tools' post using Blueprint #2, ensuring C.S. Lewis-style voice and utilizing prompt libraries from the Master Folder.",
+      "Incorporate storytelling and pastoral tone, avoiding technical jargon where possible.",
+      "Submit drafts to Theologian for RAG validation and theological review by EOW."
+    ],
+    "SEO Analyst": [
+      "Finalize primary and secondary keywords for the first two posts using the provided Semrush/Ahrefs exports.",
+      "Configure Yoast SEO plugin on WordPress with site-wide defaults and schema.",
+      "Perform on-page SEO for both new posts: meta descriptions, internal linking strategy, image alt-text.",
+      "Verify GA4 and Google Search Console tracking codes are properly installed and collecting data."
+    ],
+    "Theologian": [
+      "Collaborate with DevOps to define the knowledge base and validation criteria for the Vertex-RAG validator.",
+      "Review initial drafts of 'Ghost & Machine' and '7 Best Tools' for theological soundness, pastoral sensitivity, and adherence to guardrails (Imago Dei, no eschatology).",
+      "Perform validation checks on all theological claims using the RAG-validator prototype, ensuring a score of >= 8/10 before final approval."
+    ],
+    "DevOps": [
+      "Complete initial WordPress setup on Cloudways, ensuring Astra/Kadence theme and necessary plugins (Yoast, ThirstyAffiliates, ConvertKit) are installed and updated.",
+      "Implement critical security configurations from the Google Workspace guide: enforce 2SV, configure DKIM/SPF/DMARC records for the domain.",
+      "Build and deploy v0.1 of the Vertex AI Agent Builder RAG validator for theological content checks.",
+      "Set up GA4 and GSC properties for HolyTechAI.com and provide tracking codes to SEO Analyst."
+    ],
+    "Affiliate Manager": [
+      "Research and apply to affiliate programs for the top 10 AI tools identified in the 'Faith-Tech Market Analysis' for inclusion in the review post.",
+      "Configure ThirstyAffiliates Pro plugin to cloak and categorize affiliate links.",
+      "Create a standardized FTC disclosure statement and configure a shortcode or reusable block for automatic insertion before any affiliate content."
+    ],
+    "Community Host": [
+      "Set up the HolyTechAI Discord server with initial channels (#introductions, #announcements, #theology-and-tech, #prayer-requests).",
+      "Configure the ConvertKit account, create an email list for new subscribers, and design a simple, single-email welcome automation.",
+      "Draft initial welcome posts and engagement questions for both Discord and the email list, to be deployed as soon as the site is live."
+    ]
+  },
+  "kpis": {
+    "sessions_target": 100,
+    "subs_target": 50,
+    "rev_target": "$0"
+  },
+  "blockers": [
+    "Development of the Vertex-RAG Theology Validator is critical path for the content workflow. DevOps and Theologian must prioritize its v0.1 completion.",
+    "Approval times for affiliate programs are variable and may delay monetization of the '7 Best Christian AI Tools' post."
+  ]
+}

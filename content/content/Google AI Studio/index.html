@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Holy Tech AI: Empowering people of faith with ethical AI technology for spiritual growth and community building.">
+    <title>Holy Tech AI - Faith Meets Innovation</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles specific to home page */
+        .hero-section {
+            padding: 100px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, var(--accent-magenta), var(--accent-cyan));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 15px var(--glow-magenta), 0 0 25px var(--glow-cyan);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: var(--text-secondary);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .value-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border-cyan);
+            border-radius: 10px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--glass-border-magenta);
+            box-shadow: 0 0 20px var(--glow-magenta);
+        }
+        
+        .value-card h3 {
+            color: var(--accent-magenta);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 5px var(--glow-magenta);
+        }
+        
+        .waitlist-section {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border-cyan);
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 60px auto;
+            text-align: center;
+        }
+        
+        .waitlist-section h2 {
+            color: var(--accent-cyan);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 5px var(--glow-cyan);
+        }
+        
+        .waitlist-form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background-color: rgba(13, 27, 42, 0.6);
+            border: 1px solid var(--glass-border-cyan);
+            border-radius: 5px;
+            color: var(--text-light);
+        }
+        
+        .waitlist-form input:focus {
+            outline: none;
+            border-color: var(--accent-magenta);
+            box-shadow: 0 0 10px var(--glow-magenta);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="nav-container container">
+            <a href="index.html" class="logo-container">
+                <div class="logo" style="background-image: url('assets/images/logo without bg.png'); background-size: contain;"></div>
+                <div class="logo-text">HolyTechAI</div>
+            </a>
+            <nav>
+                <ul class="navbar">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="tools.html" class="nav-link">Tools</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="#use-cases" class="nav-link">Use Cases</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Wormwood Hook Section -->
+        <section class="container" style="margin-top: 40px; margin-bottom: 40px;">
+            <div style="max-width: 800px; margin: 0 auto; padding: 25px; background: var(--glass-bg); backdrop-filter: blur(10px); border: 1px solid var(--glass-border-magenta); border-radius: 10px; text-align: center;">
+                <p style="font-style: italic; color: var(--accent-magenta); text-shadow: 0 0 5px var(--glow-magenta); margin-bottom: 10px;">From the desk of Wormwood:</p>
+                <p style="font-size: 1.1rem; line-height: 1.6;">"My dear uncle Screwtape, I write with grave concern. The humans have begun to harness their artificial intelligence for <em>spiritual growth</em>. They're creating technology that strengthens faith rather than distracts from it. If they succeed in merging ancient wisdom with modern innovation, our carefully crafted digital distractions will be rendered useless. We must act quickly before this 'Holy Tech' movement gains momentum..."</p>
+            </div>
+        </section>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" style="background: linear-gradient(rgba(3, 6, 10, 0.7), rgba(13, 27, 42, 0.8)), url('assets/images/cooler spere blue above bible.png'); background-size: cover; background-position: center;">
+            <div class="container">
+                <h1 class="hero-title">Faith Meets Innovation</h1>
+                <p class="hero-subtitle">Empowering people of faith with ethical AI technology for spiritual growth and community building.</p>
+                <div class="cta-buttons">
+                    <a href="#waitlist" class="btn btn-primary">Join Waitlist</a>
+                    <a href="about.html" class="btn">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="container">
+            <h2 class="section-title">Our Core Values</h2>
+            <div class="value-grid card-grid">
+                <div class="value-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 8px; margin-bottom: 20px;">
+                        <img src="assets/images/ai orb.jpg" alt="Ethical AI" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Ethical AI</h3>
+                    <p>We develop AI solutions that align with faith values, ensuring technology serves humanity with integrity and respect.</p>
+                </div>
+                <div class="value-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 8px; margin-bottom: 20px;">
+                        <img src="assets/images/bible with particles coming up.jpg" alt="Spiritual Growth" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Spiritual Growth</h3>
+                    <p>Our tools are designed to enhance your spiritual journey, not replace human connection or divine relationship.</p>
+                </div>
+                <div class="value-card">
+                    <div style="height: 180px; overflow: hidden; border-radius: 8px; margin-bottom: 20px;">
+                        <img src="assets/images/faith tree with cross star.jpg" alt="Community" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Community</h3>
+                    <p>We believe in technology that brings people together, strengthening faith communities rather than isolating individuals.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Waitlist Section -->
+        <section id="waitlist" class="container">
+            <div class="waitlist-section" style="background: linear-gradient(rgba(13, 27, 42, 0.85), rgba(13, 27, 42, 0.85)), url('assets/images/glowing cross.jpg'); background-size: cover; background-position: center;">
+                <h2>Join Our Waitlist</h2>
+                <p>Be among the first to experience Holy Tech AI when we launch. We'll keep you updated on our progress.</p>
+                <form class="waitlist-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary" style="width: 100%">Sign Up</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Circuit Cross Divider -->
+    <div style="text-align: center; margin: 60px auto; max-width: 100%; height: 60px; background: url('assets/images/c8.jpg') center center; background-size: contain; background-repeat: no-repeat; opacity: 0.8;"></div>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div style="text-align: center; margin-bottom: 15px;">
+                        <img src="assets/images/cross made entirely by computer chips.jpg" alt="Tech Faith Cross" style="max-width: 100px; border-radius: 50%; border: 2px solid var(--accent-magenta); box-shadow: 0 0 15px var(--glow-magenta);">
+                    </div>
+                    <h3>HolyTechAI</h3>
+                    <p>Bridging the gap between ancient wisdom and modern technology to create a more spiritually connected digital world.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="tools.html">Tools</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#use-cases">Use Cases</a></li>
+                        <li><a href="#">Ethics Pledge</a></li>
+                        <li><a href="#">Support / FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="affiliate.html">Affiliate Program</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 HolyTechAI. All rights reserved. Built in Good Faith.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

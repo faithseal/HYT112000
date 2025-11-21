@@ -1,0 +1,15 @@
+{
+    "callback": {
+        "url": "{REPLACE-WITH-URL}",
+        "state": "{REPLACE-WITH-STATE}",
+        "headers": {
+            "api-key": "{REPLACE-WITH-API-KEY}"
+        }
+    },
+    "authority": "did:web:verifiedid.entra.microsoft.com:405d6c2a-910c-44fe-b96c-c8d3fd8b2428:662cf862-9296-e674-a0a1-74018c3093b4",
+    "registration": {
+        "clientName": "{REPLACE-WITH-CLIENT-NAME}"
+    },
+    "type": "VerifiedEmployee",
+    "manifest": "https://verifiedid.did.msidentity.com/v1.0/tenants/405d6c2a-910c-44fe-b96c-c8d3fd8b2428/verifiableCredentials/contracts/34ad5a44-aef8-8d48-f465-620dc2c3157a/manifest"
+}

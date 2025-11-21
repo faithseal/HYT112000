@@ -1,0 +1,216 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-2.5-pro",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "responseMimeType": "application/json",
+    "enableCodeExecution": false,
+    "enableSearchAsATool": false,
+    "enableBrowseAsATool": false,
+    "enableAutoFunctionResponse": false,
+    "thinkingBudget": -1
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveDocument": {
+        "id": "166ah1u2ZLdX8cZKJzfJOGF4akgMxlKAL"
+      },
+      "role": "user",
+      "tokenCount": 4645
+    }, {
+      "driveDocument": {
+        "id": "1bcCIYk2cetTNx72wAfvTT-Z1ntYitZSs"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "1nz_H37nP9Ey5BBipacyzunTqOiAr0Ry5"
+      },
+      "role": "user",
+      "tokenCount": 3097
+    }, {
+      "driveDocument": {
+        "id": "117vWxS2hnh4O-rSs-RfWoeIenEFELyrkNiZmHOvaeZk"
+      },
+      "role": "user",
+      "tokenCount": 5085
+    }, {
+      "driveDocument": {
+        "id": "1INnxAUhSF3mrIdRg3YhUZ2d2x0hk6PjfnLoj3den7Sw"
+      },
+      "role": "user",
+      "tokenCount": 3321
+    }, {
+      "driveDocument": {
+        "id": "1qV0GJM6ivWvwZVBrItf-_7fIGTxwI-0m"
+      },
+      "role": "user",
+      "tokenCount": 775
+    }, {
+      "driveDocument": {
+        "id": "1qEh9QXZ7kgMC2AJ5XYeFttYyNe5HnZqk"
+      },
+      "role": "user",
+      "tokenCount": 775
+    }, {
+      "driveDocument": {
+        "id": "1cun75b6t7nrigSyq3fbkHSzJ4NI6oRQs"
+      },
+      "role": "user",
+      "tokenCount": 3613
+    }, {
+      "driveDocument": {
+        "id": "1dL9cy8QLYRY3b9Jy7xUapZUWqoCKFhph"
+      },
+      "role": "user",
+      "tokenCount": 775
+    }, {
+      "driveDocument": {
+        "id": "146nThUsct0fIWOcx_opu8Bh1A8dHzCMX"
+      },
+      "role": "user",
+      "tokenCount": 3355
+    }, {
+      "driveDocument": {
+        "id": "1mVj32ctPyimW-cSbMSjwcNkhDVVZor4v"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "1wzTTdmSR3J_SFALi235chzNpVwtdsm6G"
+      },
+      "role": "user",
+      "tokenCount": 1291
+    }, {
+      "driveDocument": {
+        "id": "1cVvvbijiipd96K9K_-pRhX4yKlLQdJzP"
+      },
+      "role": "user",
+      "tokenCount": 1291
+    }, {
+      "driveDocument": {
+        "id": "1yFqIyFcmBz_UjH3aEIeWzqAuJzFTx8Be"
+      },
+      "role": "user",
+      "tokenCount": 775
+    }, {
+      "driveDocument": {
+        "id": "1gGyNFKKUr9OywBhwihS0Of5M19Vd_iRkLSo3vYaRLSU"
+      },
+      "role": "user",
+      "tokenCount": 15719
+    }, {
+      "driveDocument": {
+        "id": "1fU3Lu4NAMSFN3bF7FkGoAM7s916-99XnGlupwQo3CaI"
+      },
+      "role": "user",
+      "tokenCount": 20167
+    }, {
+      "driveDocument": {
+        "id": "1_S4xYuFQlZ7_GTNZqcZ8Not5TEvklA71"
+      },
+      "role": "user",
+      "tokenCount": 1033
+    }, {
+      "driveDocument": {
+        "id": "17CeOKYLjCnRQwqhc3RZJp7evQA3SjiM9RaV9VYTlqTg"
+      },
+      "role": "user",
+      "tokenCount": 8209
+    }, {
+      "driveDocument": {
+        "id": "1jmoWYPBlqKSQK8KwGzBdQ3WTpNLPNwGt"
+      },
+      "role": "user",
+      "tokenCount": 6709
+    }, {
+      "driveDocument": {
+        "id": "1ttIf3pxIq4uKMH2_fHBvPp4a1o13WJmn7r2-alJSuj4"
+      },
+      "role": "user",
+      "tokenCount": 8522
+    }, {
+      "driveDocument": {
+        "id": "1Lf2gGibXzGogV8D6pBbH-hmO299k8uRhvNp3guJtmi0"
+      },
+      "role": "user",
+      "tokenCount": 13363
+    }, {
+      "driveDocument": {
+        "id": "15MFSZuoI3ztd9lsj0jhJ7V0hRB0kEHxdWfyeTqQXm9o"
+      },
+      "role": "user",
+      "tokenCount": 13363
+    }, {
+      "driveDocument": {
+        "id": "1H5uEzkhhK6mPCI9b-yb_ordHBenHArdUeKyrr_l2uD8"
+      },
+      "role": "user",
+      "tokenCount": 16735
+    }, {
+      "driveDocument": {
+        "id": "1Abjec4D3hMw0_tw3HTNs22omPDFQa13gF7hawtpe94c"
+      },
+      "role": "user",
+      "tokenCount": 23409
+    }, {
+      "driveDocument": {
+        "id": "12_1b6ab606a6JK9_t-NqKoAByQxSoKXEczW0f-PSgNQ"
+      },
+      "role": "user",
+      "tokenCount": 7673
+    }, {
+      "driveDocument": {
+        "id": "1l0dYVBT_wD95BtMgd5AcIsmHpsFwjW9W-g0RMAW6FF0"
+      },
+      "role": "user",
+      "tokenCount": 13407
+    }, {
+      "driveDocument": {
+        "id": "1GXOoNhPLVRJGaKLtfCqQi5jQR6HPNzi2V2DVuAbXY90"
+      },
+      "role": "user",
+      "tokenCount": 4529
+    }, {
+      "text": "what docs best train a gem to write in powerful allegory that makes sense like lewis?\n",
+      "role": "user",
+      "tokenCount": 19
+    }, {
+      "text": "**Analyzing Audience Demographics**\n\nI\u0027m currently focused on extracting distinct target audiences from the provided documents. I\u0027m prioritizing the creation of a clean JSON array listing these identified audiences for \"HolyTechAI.\" My strategy involves parsing each document and cross-referencing to reduce redundancy.\n\n\n**Developing Audience Profiles**\n\nI\u0027m now focusing on detailing each audience segment. My current task is to refine the JSON structure to encapsulate each audience\u0027s profile, including their roles, pain points, needs, and how \"HolyTechAI\" can assist them. I\u0027m prioritizing the inclusion of primary and secondary audiences, with tertiary segments slated for later expansion. For each audience, I aim to provide clear descriptions, specific challenges, expressed desires, and tailored value propositions for \"HolyTechAI.\"\n\n\n**Synthesizing Audience Personas**\n\nI\u0027m now integrating information from the documents to generate a structured JSON array of \"HolyTechAI\" target audiences. I\u0027ve classified them into Primary, Secondary, and Tertiary categories. My priority is to identify the core audience groups, like \"The Tech-Forward Pastor\" and \"The Christian Parent Navigator,\" and then build out the personas, defining their roles, pain points, needs, and the value \"HolyTechAI\" brings. I\u0027m focusing on creating a concise table summarizing key audience segments and the related monetization strategy.\n\n\n**Defining Audience Segments**\n\nI\u0027m now prioritizing detailed audience personas for \"HolyTechAI.\" My strategy is to finalize JSON array by populating segments. I\u0027m focusing on defining each audience\u0027s role, their pain points, what needs they have, and how \"HolyTechAI\" can help them. The goal is a concise, well-structured list for immediate use. My focus now is creating detailed and well-supported audience definitions based on the provided data.\n\n\n**Developing Detailed Personas**\n\nI\u0027m presently synthesizing the user\u0027s data into a single, detailed JSON array. I\u0027ve structured it into primary, secondary, and tertiary audience tiers. For each persona, I\u0027m defining their roles, pain points, needs, and how \"HolyTechAI\" provides value. Monetization strategies are also being mapped to each segment. I\u0027m focusing now on elaborating descriptions of each, ensuring clarity.\n\n\n",
+      "role": "model",
+      "tokenCount": 885,
+      "isThought": true,
+      "thinkingBudget": -1,
+      "thoughtSignatures": ["", "", "", "", ""]
+    }, {
+      "text": "[\n  {\n    \"category\": \"Primary Audiences\",\n    \"description\": \"These are the core groups with the most urgent needs and highest receptivity to HolyTechAI\u0027s mission. They represent the primary market for initial content and product development.\",\n    \"personas\": [\n      {\n        \"name\": \"The Tech-Forward Pastor\",\n        \"description\": \"A pastor or church leader (age 35-55, seminary-educated) who is open to technology but cautious about its spiritual implications. They want to enhance their ministry\u0027s effectiveness without sacrificing theological depth or pastoral authenticity.\",\n        \"pain_points\": [\n          \"Administrative overload and burnout.\",\n          \"Struggling to find time for deep sermon preparation.\",\n          \"Hesitation to adopt AI due to fears of theological error or soulless automation.\",\n          \"Feeling disconnected from younger, digital-native generations.\"\n        ],\n        \"needs\": [\n          \"Theologically sound AI sermon prep assistants.\",\n          \"Ethical frameworks for using AI in ministry.\",\n          \"Trustworthy reviews of church management and outreach tools.\",\n          \"Automation tools that free up time for pastoral care.\"\n        ],\n        \"value_proposition\": \"Enhance your ministry and redeem your time without losing your pastoral heart.\"\n      },\n      {\n        \"name\": \"The Christian Parent Navigator\",\n        \"description\": \"A parent (age 30-45) trying to raise children faithfully in a tech-saturated world. They are often \u0027media-stressed\u0027 and feel ill-equipped to guide their family\u0027s digital habits.\",\n        \"pain_points\": [\n          \"Fear that secular algorithms are shaping their children\u0027s values.\",\n          \"Worry about screen time, online safety, and technology addiction.\",\n          \"Lack of faith-based resources for digital discipleship.\",\n          \"Difficulty finding AI-powered educational tools that align with their worldview.\"\n        ],\n        \"needs\": [\n          \"Practical, biblical guidance on screen time and social media.\",\n          \"Vetted lists of safe, faith-aligned apps and AI tools for education.\",\n          \"Family-oriented digital discipleship resources and devotionals.\",\n          \"Tools and frameworks for creating a family \u0027tech covenant\u0027.\"\n        ],\n        \"value_proposition\": \"Raise digitally wise disciples in an AI-driven world.\"\n      },\n      {\n        \"name\": \"The Ministry Innovator / Youth Leader\",\n        \"description\": \"A youth pastor, young adult minister, or church staffer (age 25-40) who is social media savvy and eager to use new tools to engage digital natives.\",\n        \"pain_points\": [\n          \"Struggling to create engaging content for Gen Z and Alpha.\",\n          \"Feeling a generational disconnect with traditional church methods.\",\n          \"Concerns about maintaining authenticity while using digital tools.\",\n          \"Limited budget for expensive software.\"\n        ],\n        \"needs\": [\n          \"Creative AI tools for visual content, lesson planning, and social media.\",\n          \"Practical playbooks for using AI in youth and young adult ministry.\",\n          \"Affordable and effective engagement technologies.\",\n          \"Guidance on fostering genuine community online.\"\n        ],\n        \"value_proposition\": \"Reach digital natives with the unchanging Gospel using cutting-edge tools.\"\n      },\n      {\n        \"name\": \"The AI-Curious Seeker / Rebuilder\",\n        \"description\": \"An individual who may be skeptical of organized religion but is intellectually and spiritually curious about the big questions AI raises. This includes students, academics, and those deconstructing or rebuilding their faith.\",\n        \"pain_points\": [\n          \"Distrust of institutional or dogmatic answers.\",\n          \"Feeling that faith and modern science/technology are incompatible.\",\n          \"Searching for meaning in a complex, often confusing world.\",\n          \"Fear of simplistic, anti-intellectual religious responses to technology.\"\n        ],\n        \"needs\": [\n          \"Nuanced, intellectually honest content exploring faith and AI ethics.\",\n          \"A non-judgmental space for asking difficult questions.\",\n          \"Thoughtful engagement that respects reason and acknowledges mystery.\",\n          \"Content that speaks with the intellectual clarity and imaginative depth of C.S. Lewis.\"\n        ],\n        \"value_proposition\": \"A sanctuary for curious minds, where deep questions about faith and the future are explored with wisdom and wonder.\"\n      }\n    ]\n  },\n  {\n    \"category\": \"Secondary Audiences\",\n    \"description\": \"Strategic expansion groups that have specific, high-value needs and can be reached as HolyTechAI builds authority. They are crucial for long-tail SEO and diversified revenue.\",\n    \"personas\": [\n      {\n        \"name\": \"Homeschooling Families \u0026 Co-ops\",\n        \"pain_points\": [\n          \"Difficulty finding AI-powered educational tools that align with a Christian worldview.\",\n          \"Lack of a trusted curator for faith-based tech curriculum.\"\n        ],\n        \"needs\": [\n          \"Reviews of AI educational platforms from a Christian perspective.\",\n          \"AI-assisted curriculum planning tools.\",\n          \"Guides for teaching digital ethics to children.\"\n        ],\n        \"value_proposition\": \"Your homeschool\u0027s trusted partner for faith-aligned educational technology.\"\n      },\n      {\n        \"name\": \"Christian Educators \u0026 University Chaplains\",\n        \"pain_points\": [\n          \"Balancing academic integrity with faith integration when discussing AI.\",\n          \"Need for resources to guide students on technology ethics.\"\n        ],\n        \"needs\": [\n          \"Curriculum modules on Christian AI ethics.\",\n          \"Case studies and discussion guides for classroom use.\",\n          \"A resource to recommend to students wrestling with these topics.\"\n        ],\n        \"value_proposition\": \"Bridge faith and the future in your classroom.\"\n      },\n      {\n        \"name\": \"Seminary Students \u0026 Theologians\",\n        \"pain_points\": [\n          \"A disconnect between traditional theological training and the realities of tech-integrated ministry.\",\n          \"Lack of advanced academic resources on the theology of technology.\"\n        ],\n        \"needs\": [\n          \"AI-powered research and exegesis tools.\",\n          \"Deep-dive articles and whitepapers on emerging theological questions.\",\n          \"A platform for scholarly dialogue on faith and AI.\"\n        ],\n        \"value_proposition\": \"Study the eternal Word and the emerging world with wisdom.\"\n      },\n      {\n        \"name\": \"Christian Professionals \u0026 Entrepreneurs in Tech\",\n        \"pain_points\": [\n          \"Feeling isolated in secular tech workplaces.\",\n          \"Struggling with ethical compromises and the spiritual impact of their work.\",\n          \"Lack of a theological framework for redemptive innovation.\"\n        ],\n        \"needs\": [\n          \"A community of like-minded \u0027faithful builders\u0027.\",\n          \"Ethical frameworks for product development.\",\n          \"Inspiration and case studies of faith-driven tech ventures.\"\n        ],\n        \"value_proposition\": \"Build with code as liturgy. Innovate for the Kingdom.\"\n      }\n    ]\n  },\n  {\n    \"category\": \"Tertiary \u0026 Niche Audiences\",\n    \"description\": \"Long-term growth opportunities and highly engaged niche communities that can be cultivated through specialized content and community features.\",\n    \"personas\": [\n      {\n        \"name\": \"Digital Monastics \u0026 Rule-of-Life Seekers\",\n        \"pain_points\": [\n          \"Spiritual restlessness and exhaustion from technology addiction.\",\n          \"A desire to live a more intentional, contemplative life in a distracted world.\"\n        ],\n        \"needs\": [\n          \"Guidance on digital fasting and Sabbath practices.\",\n          \"Tools for mindful technology use and liturgical reminders.\",\n          \"A framework for creating a personal \u0027Rule of Life for the Digital Age\u0027.\"\n        ],\n        \"value_proposition\": \"Craft a Rule of Life for the AI age.\"\n      },\n      {\n        \"name\": \"Ecumenical \u0026 Non-Evangelical Faith Communities\",\n        \"pain_points\": [\n          \"Faith-tech resources are often narrowly focused on an Evangelical context.\",\n          \"Lack of tools and content that respect Catholic, Orthodox, or Mainline traditions.\"\n        ],\n        \"needs\": [\n          \"AI tools trained on a broader set of theological sources (e.g., Church Fathers, Catechism).\",\n          \"Content that engages with diverse denominational perspectives on ethics and technology.\"\n        ],\n        \"value_proposition\": \"A unifying digital bridge across sacred traditions.\"\n      },\n      {\n        \"name\": \"Christian Content Creators \u0026 Writers\",\n        \"pain_points\": [\n          \"Creative burnout and the pressure to produce content.\",\n          \"Ethical concerns about using AI for creative work.\"\n        ],\n        \"needs\": [\n          \"AI writing assistants trained for a Christian voice.\",\n          \"Tools for sermon repurposing, podcast editing, and social media planning.\",\n          \"Ethical guidelines for \u0027co-creating with the machine\u0027.\"\n        ],\n        \"value_proposition\": \"Create with spiritual integrity, not algorithmic compromise.\"\n      },\n      {\n        \"name\": \"Faith-Influenced AI Skeptics\",\n        \"pain_points\": [\n          \"Theological caution and overwhelm regarding the pace of AI change.\",\n          \"Concern that the church is uncritically adopting secular technology.\"\n        ],\n        \"needs\": [\n          \"Intelligent, charitable engagement with their concerns.\",\n          \"Clear explanations of AI\u0027s limitations and dangers.\",\n          \"Content that models discernment rather than blind adoption.\"\n        ],\n        \"value_proposition\": \"We take your caution seriously. Let\u0027s reason together.\"\n      }\n    ]\n  },\n  {\n    \"category\": \"Audience \u0026 Monetization Matrix\",\n    \"description\": \"A summary table mapping the primary and secondary audiences to HolyTechAI\u0027s tiered monetization strategy.\",\n    \"matrix\": [\n      {\n        \"persona\": \"The Tech-Forward Pastor\",\n        \"primary_monetization\": \"Platform Subscriptions (Ministry AI Toolkit)\",\n        \"secondary_monetization\": \"Consulting \u0026 Services, Affiliate Marketing\"\n      },\n      {\n        \"persona\": \"The Christian Parent Navigator\",\n        \"primary_monetization\": \"Digital Products (Guides, Courses)\",\n        \"secondary_monetization\": \"Affiliate Marketing (safe apps, books)\"\n      },\n      {\n        \"persona\": \"The Ministry Innovator\",\n        \"primary_monetization\": \"Digital Products (Toolkits, Playbooks)\",\n        \"secondary_monetization\": \"Affiliate Marketing (creative tools)\"\n      },\n      {\n        \"persona\": \"The AI-Curious Seeker\",\n        \"primary_monetization\": \"Top-of-Funnel (Free Content)\",\n        \"secondary_monetization\": \"Entry-level Digital Products, Newsletter lead for other tiers\"\n      },\n      {\n        \"persona\": \"Homeschooling Families\",\n        \"primary_monetization\": \"Affiliate Marketing (Curriculum, Tools)\",\n        \"secondary_monetization\": \"Digital Products (Family Guides)\"\n      },\n      {\n        \"persona\": \"Seminary Students \u0026 Theologians\",\n        \"primary_monetization\": \"Platform Subscriptions (Premium Tools)\",\n        \"secondary_monetization\": \"Affiliate Marketing (Logos, research software)\"\n      },\n      {\n        \"persona\": \"Christian Professionals \u0026 Entrepreneurs\",\n        \"primary_monetization\": \"Consulting \u0026 Services\",\n        \"secondary_monetization\": \"Premium Community / Mastermind access\"\n      }\n    ]\n  }\n]",
+      "role": "model",
+      "finishReason": "STOP",
+      "tokenCount": 2550,
+      "isJson": true
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}

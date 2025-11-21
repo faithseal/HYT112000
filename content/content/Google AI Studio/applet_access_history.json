@@ -1,0 +1,366 @@
+{
+  "applets": [{
+    "lastAccessTime": "2025-11-20T02:26:35.322364Z",
+    "firstAccessTime": "2025-11-12T20:40:54.660705Z",
+    "source": {
+      "drive": {
+        "resourceId": "1NTXeTJ1_EeDEngQRRY_HIKTURMqeos-4",
+        "revisionId": "0B9xJlQnhrGYzRDBrS2FtNGgrYkVvZzRZa3NhTVlEQm1Ja0VFPQ"
+      }
+    },
+    "name": "Copy of Copy of Theological Explorer",
+    "description": "An interactive AI guide to explore the history of Christian thought, focusing on concepts like the omni-attributes and the Tetragrammaton using voice, search, and deep thought modes."
+  }, {
+    "lastAccessTime": "2025-11-19T03:18:44.623121Z",
+    "firstAccessTime": "2025-11-19T03:16:38.523892Z",
+    "source": {
+      "drive": {
+        "resourceId": "1SVu_g_9UkfmrMQhbpjWjLB5zUyYh9lEz",
+        "revisionId": "0B9xJlQnhrGYzR0gxWE5vVlFzbXErem5FY3hyR1FvVExrRmhJPQ"
+      }
+    },
+    "name": "SecOps: Breach Protocol",
+    "description": "A gamified security analysis tool that turns code hardening into a cyberpunk RPG. Analyze your code, find vulnerabilities (bugs), and earn XP by securing your project."
+  }, {
+    "lastAccessTime": "2025-11-12T20:29:19.614007Z",
+    "firstAccessTime": "2025-11-12T19:30:30.904517Z",
+    "source": {
+      "drive": {
+        "resourceId": "1EIatMxX9IPMKM5BQsFokOLId63BewzZW",
+        "revisionId": "0B9xJlQnhrGYzM2lmUGhpaWErRjZVQ2FPU0xsTGVPUVJxTk9NPQ"
+      }
+    },
+    "name": "Copy of Theological Explorer",
+    "description": "An interactive AI guide to explore the history of Christian thought, focusing on concepts like the omni-attributes and the Tetragrammaton using voice, search, and deep thought modes."
+  }, {
+    "lastAccessTime": "2025-11-12T19:49:54.347255Z",
+    "firstAccessTime": "2025-11-12T19:49:54.347255Z",
+    "source": {
+      "drive": {
+        "resourceId": "1opkMryl5tJ3lqJ7R1jDsMIQBDOzJBH8R",
+        "revisionId": "0B9xJlQnhrGYzTHFzNDNKWHpqcTRmZ1psbVFKOW1leXVBcTRRPQ"
+      }
+    },
+    "name": "Copy of Theological Explorer",
+    "description": "An interactive AI guide to explore the history of Christian thought, focusing on concepts like the omni-attributes and the Tetragrammaton using voice, search, and deep thought modes."
+  }, {
+    "lastAccessTime": "2025-11-11T16:41:06.407655Z",
+    "firstAccessTime": "2025-11-11T16:41:06.407655Z",
+    "source": {
+      "drive": {
+        "resourceId": "1FeMXt3tLWKVkkn51X5piPgg9JnnWMoK0",
+        "revisionId": "0B9xJlQnhrGYzbTJjTitxMHZ1dTBDbm10U0NyVjhWb2tsWnlNPQ"
+      }
+    },
+    "name": "Copy of Gemini AI Suite",
+    "description": "An all-in-one application to edit images, generate and analyze videos, and answer complex questions using the power of Google\u0027s Gemini AI."
+  }, {
+    "lastAccessTime": "2025-11-11T16:35:23.538551Z",
+    "firstAccessTime": "2025-11-11T16:31:06.413095Z",
+    "source": {
+      "drive": {
+        "resourceId": "1Ee5CWFmm3dPm2AHgyykiIqTVp__85ypE",
+        "revisionId": "0B9xJlQnhrGYzckRLekdrUVJZK0QvNnd4eGNpdi93Q2s1OXNjPQ"
+      }
+    },
+    "name": "Gemini AI Suite",
+    "description": "An all-in-one application to edit images, generate and analyze videos, and answer complex questions using the power of Google\u0027s Gemini AI."
+  }, {
+    "lastAccessTime": "2025-11-03T20:20:41.359963Z",
+    "firstAccessTime": "2025-11-03T20:20:41.359963Z",
+    "source": {
+      "drive": {
+        "resourceId": "1wpS80VN3_K5OcTB1cPuASWKESph7wN-E",
+        "revisionId": "0B9xJlQnhrGYzdU8wK0pndkg2aEV1cHlYRDh5NkhNb1Z4MjhnPQ"
+      }
+    },
+    "name": "Gemini Multi-Tool Sidebar",
+    "description": "An AI-powered sidebar with tools for image editing, live voice chat, grounded search, and video generation."
+  }, {
+    "lastAccessTime": "2025-11-03T20:12:50.975792Z",
+    "firstAccessTime": "2025-10-21T11:54:04.094413Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "gemini_os"
+      }
+    },
+    "name": "Gemini OS",
+    "description": "Simulate a computer with a UI that is generated dynamically from user interactions."
+  }, {
+    "lastAccessTime": "2025-11-03T20:12:39.453177Z",
+    "firstAccessTime": "2025-10-30T00:11:34.901250Z",
+    "source": {
+      "drive": {
+        "resourceId": "1MSlzSF_v8aJe5lmHi-qJMZJ1g1UIcLIN",
+        "revisionId": "0B9xJlQnhrGYzWHV4cm5VdzE3ZElEa2R1LzhoS0dXdFZQWGY0PQ"
+      }
+    },
+    "name": "AI Meme \u0026 Video Magic",
+    "description": "Generate hilarious memes and stunning videos in seconds. Upload an image, let AI create the perfect caption or generate a video from a text prompt. Further edit your creations using Gemini."
+  }, {
+    "lastAccessTime": "2025-11-03T04:22:12.612852Z",
+    "firstAccessTime": "2025-10-21T14:11:36.439343Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "veo_studio"
+      }
+    },
+    "name": "Veo Studio",
+    "description": "Describe any scene and get a stunning video in seconds. An effortless video generator powered by Veo."
+  }, {
+    "lastAccessTime": "2025-10-30T10:56:59.317621Z",
+    "firstAccessTime": "2025-10-30T00:09:55.020885Z",
+    "source": {
+      "drive": {
+        "resourceId": "1RPY6-e2GpeNNNFdyX8S0imxwxBfbCkts",
+        "revisionId": "0B9xJlQnhrGYzbUVVSmtRVjE2L2pUalYralg3YnJYN2M3dm93PQ"
+      }
+    },
+    "name": "AI Meme Magic",
+    "description": "Generate hilarious memes in seconds. Upload an image or use a template, and let AI create the perfect caption. Further edit your creation with text prompts using Gemini."
+  }, {
+    "lastAccessTime": "2025-10-25T02:20:35.640584Z",
+    "firstAccessTime": "2025-10-25T00:44:11.620682Z",
+    "source": {
+      "drive": {
+        "resourceId": "1dT0EFOLzWah4vfZDSSSLqoKl3fvxbRg6",
+        "revisionId": "0B9xJlQnhrGYzQWtxSlVkVE9tOVRBNWsrbWl4SU9BNlBQUXI0PQ"
+      }
+    },
+    "name": "Audio Orb",
+    "description": "Speak, and the orb responds. An interactive experience powered by the Live Audio API."
+  }, {
+    "lastAccessTime": "2025-10-24T21:55:34.694002Z",
+    "firstAccessTime": "2025-10-21T14:04:14.709930Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "live_audio"
+      }
+    },
+    "name": "Audio Orb",
+    "description": "Speak, and the orb responds. An interactive experience powered by the Live Audio API."
+  }, {
+    "lastAccessTime": "2025-10-21T14:15:11.012711Z",
+    "firstAccessTime": "2025-10-21T14:14:20.772206Z",
+    "source": {
+      "drive": {
+        "resourceId": "1tVB8XB3fyUwSdpyxPjBGjgru6vRxWSuU",
+        "revisionId": "0B9xJlQnhrGYzRWFWNWlBZk1CaEFBT2ZSVTN6K0FMUXQ3Wnc0PQ"
+      }
+    },
+    "name": "Copy of Veo Studio",
+    "description": "Describe any scene and get a stunning video in seconds. An effortless video generator powered by Veo."
+  }, {
+    "lastAccessTime": "2025-10-21T14:01:42.419195Z",
+    "firstAccessTime": "2025-10-15T06:41:47.744674Z",
+    "source": {
+      "drive": {
+        "resourceId": "1YunDwVfaqnlf91pIAR7mCPjp705BMvbE",
+        "revisionId": "0B9xJlQnhrGYzZ3VSaTFObkt0VXdUR1BMdXhGQkhvdmFxdFhjPQ"
+      }
+    },
+    "name": "Copy of Copy of Native Audio Function Call Sandbox",
+    "description": "Build your own Native Audio Function Call app! An interactive sandbox for experimenting with native audio streaming and function calling using the Gemini API."
+  }, {
+    "lastAccessTime": "2025-10-21T11:18:39.206634Z",
+    "firstAccessTime": "2025-10-14T09:18:55.022356Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "bananimate"
+      }
+    },
+    "name": "Bananimate",
+    "description": "Create animated GIFs with Nano Banana from your images and prompts."
+  }, {
+    "lastAccessTime": "2025-10-16T01:53:59.219448Z",
+    "firstAccessTime": "2025-06-15T07:28:45.911218Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "chatterbots"
+      }
+    },
+    "name": "ChatterBots",
+    "description": "An interactive tool that allows you to design, test, and banter with custom AI characters on the fly."
+  }, {
+    "lastAccessTime": "2025-10-16T01:52:58.872163Z",
+    "firstAccessTime": "2025-10-15T06:41:29.381524Z",
+    "source": {
+      "drive": {
+        "resourceId": "1jDG5DkgpPj79O25T9Fpv8ANc1qLG5qzg",
+        "revisionId": "0B9xJlQnhrGYzS2pvT3I1WlU4cE4wZE9uU0t5dGRzL3ZWUGZ3PQ"
+      }
+    },
+    "name": "Copy of Copy of MediaSim",
+    "description": "Create and simulate generative media with the latest Veo 3 Fast and GenMedia models using tldraw canvas to explore different workfflows"
+  }, {
+    "lastAccessTime": "2025-10-15T06:42:38.486151Z",
+    "firstAccessTime": "2025-10-14T20:14:08.490166Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "gembooth"
+      }
+    },
+    "name": "GemBooth",
+    "description": "Try native image model effects with your webcam."
+  }, {
+    "lastAccessTime": "2025-10-15T06:41:36.163812Z",
+    "firstAccessTime": "2025-10-15T06:41:36.163812Z",
+    "source": {
+      "drive": {
+        "resourceId": "14o8REm_1k4Yj2tD_xu1pxA0F3HQEAr2W",
+        "revisionId": "0B9xJlQnhrGYzNVNpRFJGVnFGaGRGZnBOYWtRT2NxcEovdWlrPQ"
+      }
+    },
+    "name": "Copy of Copy of Bananimate",
+    "description": "Create animated GIFs with Nano Banana from your images and prompts"
+  }, {
+    "lastAccessTime": "2025-10-15T06:40:50.025376Z",
+    "firstAccessTime": "2025-10-15T06:40:27.742349Z",
+    "source": {
+      "drive": {
+        "resourceId": "1nz83gP8gZBEutlJN4vjUUjUc9szRRY-5",
+        "revisionId": "0B9xJlQnhrGYza2dlUm4wZzZ3dVpYUU0zZk9Va3dvN0Nwemo4PQ"
+      }
+    },
+    "name": "Copy of Native Audio Function Call Sandbox",
+    "description": "Build your own Native Audio Function Call app! An interactive sandbox for experimenting with native audio streaming and function calling using the Gemini API."
+  }, {
+    "lastAccessTime": "2025-10-15T06:40:08.848261Z",
+    "firstAccessTime": "2025-10-15T03:04:28.538967Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "native_audio_function_call_sandbox"
+      }
+    },
+    "name": "Native Audio Function Call Sandbox",
+    "description": "Build your own Native Audio Function Call app! An interactive sandbox for experimenting with native audio streaming and function calling using the Gemini API."
+  }, {
+    "lastAccessTime": "2025-10-15T06:39:55.804681Z",
+    "firstAccessTime": "2025-10-15T06:39:10.004177Z",
+    "source": {
+      "drive": {
+        "resourceId": "1W3kiNKQXjKHl4saOTRAALFGwT5cnXp_e",
+        "revisionId": "0B9xJlQnhrGYzSEswSnM4ODhEWU9XZFljZzBqRmMxL0x2di9RPQ"
+      }
+    },
+    "name": "Copy of Bananimate",
+    "description": "Create animated GIFs with Nano Banana from your images and prompts"
+  }, {
+    "lastAccessTime": "2025-10-15T06:39:41.380429Z",
+    "firstAccessTime": "2025-10-15T06:38:20.083877Z",
+    "source": {
+      "drive": {
+        "resourceId": "1HAN62ALH3rV8Tha_hprwBvOcRZEFkYQa",
+        "revisionId": "0B9xJlQnhrGYzY2g0TGJBaWIzM3pPUjRUYTE1VmFrSWJWbGxRPQ"
+      }
+    },
+    "name": "Copy of MediaSim",
+    "description": "Create and simulate generative media with the latest Veo 3 Fast and GenMedia models using tldraw canvas to explore different workfflows"
+  }, {
+    "lastAccessTime": "2025-10-15T06:37:52.582010Z",
+    "firstAccessTime": "2025-10-14T21:14:01.442402Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "mediasim"
+      }
+    },
+    "name": "MediaSim",
+    "description": "Create and simulate generative media with the latest Veo 3 Fast and GenMedia models using tldraw canvas to explore different workfflows"
+  }, {
+    "lastAccessTime": "2025-10-15T03:17:21.312903Z",
+    "firstAccessTime": "2025-10-15T03:17:21.312903Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "promptdj"
+      }
+    },
+    "name": "PromptDJ",
+    "description": "Steer a continuous stream of music with text prompts"
+  }, {
+    "lastAccessTime": "2025-06-30T05:57:41.042300Z",
+    "firstAccessTime": "2025-06-30T05:57:41.042300Z",
+    "source": {
+      "drive": {
+        "resourceId": "1Qy7DbvHDaDPIQbcFpk6DnPAJhOdTvmGa",
+        "revisionId": "0B9xJlQnhrGYzYmYvNVhOM1hkWHNBekhwdFIxTHNUdTJCeGo0PQ"
+      }
+    },
+    "name": "HolyTech AI: Market \u0026amp; Strategy Hub",
+    "description": "An AI-powered dashboard providing strategic insights, competitor analysis, and market opportunities at the intersection of faith and technology. Based on comprehensive research, this app visualizes data and allows interactive exploration of the Faith-Tech landscape."
+  }, {
+    "lastAccessTime": "2025-06-28T10:32:19.587382Z",
+    "firstAccessTime": "2025-06-28T10:32:19.587382Z",
+    "source": {
+      "drive": {
+        "resourceId": "1weQT2m4DmVaN54Kfwo734lc43BiLi7ZE",
+        "revisionId": "0B9xJlQnhrGYzVGFaY3F5WHNxQVNBRnd2TitYN21tUWlrVG9rPQ"
+      }
+    },
+    "name": "AI Platform Guide 2025",
+    "description": "A comprehensive analysis of the AI platform landscape in 2025. This guide provides a detailed comparison of major AI platforms, their unique strengths, best use cases, and capabilities to help you find your perfect digital assistant."
+  }, {
+    "lastAccessTime": "2025-06-09T02:08:31.364813Z",
+    "firstAccessTime": "2025-05-31T14:10:24.526787Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "promptdj-midi"
+      }
+    },
+    "name": "PromptDJ MIDI",
+    "description": "Control real time music with a MIDI controller."
+  }, {
+    "lastAccessTime": "2025-06-08T06:50:48.198390Z",
+    "firstAccessTime": "2025-06-08T06:50:48.198390Z",
+    "source": {
+      "drive": {
+        "resourceId": "1fKi2AXcFEqXjvozXAiySQQR9ruc4-aNF",
+        "revisionId": "0B9xJlQnhrGYzaElzWGNXSHptQnlMUFJmUEJVeVJOQ3ZmVTg0PQ"
+      }
+    },
+    "name": "Copy of QuantumCompute Ethical AI Explorer",
+    "description": "A React web application showcasing quantum computation simulations and API interactions, with a focus on ethical AI considerations. Features interactive tabs for computation and API exploration, styled with Tailwind CSS for a futuristic aesthetic."
+  }, {
+    "lastAccessTime": "2025-06-08T06:28:33.369102Z",
+    "firstAccessTime": "2025-06-08T06:28:33.369102Z",
+    "source": {
+      "drive": {
+        "resourceId": "1HonhbPvWb7prhBUy69DZJAdkV4tU7tEd",
+        "revisionId": "0B9xJlQnhrGYzVGpHNnl0VWM5M3BFZ01VSU43YkYrdGdnTzlnPQ"
+      }
+    },
+    "name": "QuantumCompute Ethical AI Explorer",
+    "description": "A React web application showcasing quantum computation simulations and API interactions, with a focus on ethical AI considerations. Features interactive tabs for computation and API exploration, styled with Tailwind CSS for a futuristic aesthetic."
+  }, {
+    "lastAccessTime": "2025-05-31T19:05:30.486196Z",
+    "firstAccessTime": "2025-05-31T19:05:30.486196Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "image-to-code"
+      }
+    },
+    "name": "Image to Code",
+    "description": "Transform images into interactive p5.js code sketches with AI! Generate multiple clever, playful variations and bring your photos to life."
+  }, {
+    "lastAccessTime": "2025-05-31T15:49:33.369612Z",
+    "firstAccessTime": "2025-05-22T04:55:41.298965Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "mcp_maps_basic"
+      }
+    },
+    "name": "MCP Maps Basic",
+    "description": "MCP \u0026 Gemini power your global guide! AI answers geo-queries on interactive maps. Explore, discover, and see the world anew."
+  }]
+}
