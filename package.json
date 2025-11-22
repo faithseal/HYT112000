@@ -1,0 +1,25 @@
+{
+  "name": "hyt2",
+  "version": "1.0.0",
+  "description": "> *\"The task of the modern educator is not to cut down jungles, but to irrigate deserts.\"* - C.S. Lewis",
+  "main": "index.js",
+  "scripts": {
+    "dev": "serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faithseal/HYT2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faithseal/HYT2/issues"
+  },
+  "homepage": "https://github.com/faithseal/HYT2#readme",
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}
